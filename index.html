@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Resultados - Nutre tu Vida Ahora</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="fas fa-leaf me-2"></i>
+                    <strong>Nutre tu Vida Ahora</strong>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#resumen">Resumen</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#ventas">Ventas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#suscripciones">Suscripciones</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#satisfaccion">Satisfacción</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#canales">Canales</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#conclusion">Conclusión</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 mb-4">Análisis de Resultados del Plan de Marketing Digital</h1>
+                    <p class="lead mb-4">Comparativa de métricas: Primera fase vs. Última fase</p>
+                    <div class="d-flex gap-3">
+                        <span class="badge bg-primary">2025</span>
+                        <span class="badge bg-success">+67% Ventas</span>
+                        <span class="badge bg-info">+192% Suscriptores</span>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="chart-container">
+                        <canvas id="resumenChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Ventas -->
+    <section id="ventas" class="section-padding">
+        <div class="container">
+            <h2 class="section-title mb-5"><i class="fas fa-chart-line me-3"></i>Aumento de Ventas</h2>
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="chart-container-large">
+                        <canvas id="ventasChart"></canvas>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="metric-card">
+                        <h3>Resultados Clave</h3>
+                        <div class="metric-result">
+                            <div class="metric-item">
+                                <span class="metric-label">Crecimiento Ventas</span>
+                                <span class="metric-value positive">+67%</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Tasa Conversión</span>
+                                <span class="metric-value positive">+81%</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Ticket Promedio</span>
+                                <span class="metric-value positive">+14%</span>
+                            </div>
+                        </div>
+                        <p class="analysis-text mt-3">
+                            <strong>Análisis:</strong> El incremento del 67% en ventas responde a campañas dirigidas en redes sociales y optimización de embudos de venta.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Suscripciones -->
+    <section id="suscripciones" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title mb-5"><i class="fas fa-users me-3"></i>Suscripciones Crecientes</h2>
+            <div class="row mb-5">
+                <div class="col-md-4">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3 class="stat-number">+192%</h3>
+                        <p class="stat-label">Newsletter</p>
+                        <p class="stat-detail">1.200 → 3.500 suscriptores</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <h3 class="stat-number">+149%</h3>
+                        <p class="stat-label">Instagram</p>
+                        <p class="stat-detail">4.500 → 11.200 seguidores</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                        <h3 class="stat-number">+163%</h3>
+                        <p class="stat-label">Facebook</p>
+                        <p class="stat-detail">800 → 2.100 comunidad activa</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chart-container">
+                <canvas id="suscripcionesChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Satisfacción -->
+    <section id="satisfaccion" class="section-padding">
+        <div class="container">
+            <h2 class="section-title mb-5"><i class="fas fa-smile me-3"></i>Satisfacción del Cliente</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="chart-container">
+                        <canvas id="npsChart"></canvas>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead class="table-success">
+                                <tr>
+                                    <th>Métrica</th>
+                                    <th>Primera Fase</th>
+                                    <th>Última Fase</th>
+                                    <th>Variación</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>NPS</td>
+                                    <td>+28</td>
+                                    <td>+45</td>
+                                    <td><span class="positive">+17 pts</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Reseñas Positivas</td>
+                                    <td>76%</td>
+                                    <td>89%</td>
+                                    <td><span class="positive">+13 pts</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Tasa de Repetición</td>
+                                    <td>35%</td>
+                                    <td>52%</td>
+                                    <td><span class="positive">+17 pts</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="alert alert-info mt-4">
+                        <i class="fas fa-info-circle me-2"></i>
+                        <strong>Análisis:</strong> La mejora en NPS refleja mayor confianza en la marca, respaldada por transparencia científica y comunidad de apoyo.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Canales Digitales -->
+    <section id="canales" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title mb-5"><i class="fas fa-broadcast-tower me-3"></i>Resultados por Canal Digital</h2>
+            <div class="table-responsive">
+                <table class="table table-bordered">
+                    <thead class="table-success">
+                        <tr>
+                            <th>Plataforma</th>
+                            <th>Alcance Inicial</th>
+                            <th>Alcance Final</th>
+                            <th>Engagement Inicial</th>
+                            <th>Engagement Final</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fab fa-instagram me-2"></i>Instagram</td>
+                            <td>12.000</td>
+                            <td>45.000</td>
+                            <td>3,2%</td>
+                            <td><span class="positive">5,8%</span></td>
+                        </tr>
+                        <tr>
+                            <td><i class="fab fa-facebook me-2"></i>Facebook</td>
+                            <td>8.500</td>
+                            <td>22.000</td>
+                            <td>2,8%</td>
+                            <td><span class="positive">4,1%</span></td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-blog me-2"></i>Blog / Web</td>
+                            <td>2.500 visitas</td>
+                            <td>7.800 visitas</td>
+                            <td>1,5 min</td>
+                            <td><span class="positive">3,2 min</span></td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-envelope me-2"></i>Email Marketing</td>
+                            <td>18% apertura</td>
+                            <td>32% apertura</td>
+                            <td>4% CTR</td>
+                            <td><span class="positive">9% CTR</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Conclusión -->
+    <section id="conclusion" class="section-padding">
+        <div class="container">
+            <h2 class="section-title mb-5"><i class="fas fa-check-circle me-3"></i>Conclusión Final</h2>
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="conclusion-card">
+                        <h3 class="mb-4">Logros del Plan de Marketing Digital</h3>
+                        <div class="achievement-list">
+                            <div class="achievement-item">
+                                <div class="achievement-icon success">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="achievement-content">
+                                    <h5>Ventas incrementadas en un 67%</h5>
+                                    <p>Gracias a campañas segmentadas y optimización de conversión.</p>
+                                </div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-icon success">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="achievement-content">
+                                    <h5>Crecimiento exponencial de comunidad</h5>
+                                    <p>Superando el 150% en seguidores y suscriptores.</p>
+                                </div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-icon success">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="achievement-content">
+                                    <h5>Mejora en satisfacción del cliente</h5>
+                                    <p>NPS de +45 y 89% de reseñas positivas.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h4 class="mt-5 mb-3">Recomendaciones para la siguiente fase:</h4>
+                        <div class="recommendations">
+                            <div class="recommendation-item">
+                                <span class="rec-number">1</span>
+                                <span>Implementar mayor automatización en procesos de seguimiento y CRM</span>
+                            </div>
+                            <div class="recommendation-item">
+                                <span class="rec-number">2</span>
+                                <span>Explorar colaboraciones con influencers del sector salud y fitness</span>
+                            </div>
+                            <div class="recommendation-item">
+                                <span class="rec-number">3</span>
+                                <span>Desarrollar contenido en video para TikTok y YouTube</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="resources-card">
+                        <h3 class="mb-4">Recursos Digitales</h3>
+                        <div class="resource-item">
+                            <i class="fab fa-github me-3"></i>
+                            <div>
+                                <h6>Sitio Web en GitHub</h6>
+                                <a href="https://github.com/usuario/nutre-tu-vida" class="resource-link">
+                                    github.com/usuario/nutre-tu-vida
+                                </a>
+                            </div>
+                        </div>
+                        <div class="resource-item mt-4">
+                            <i class="fab fa-github me-3"></i>
+                            <div>
+                                <h6>Landing Page en GitHub</h6>
+                                <a href="https://github.com/usuario/nutre-tu-vida-landing" class="resource-link">
+                                    github.com/usuario/nutre-tu-vida-landing
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-info mt-5">
+                            <h5 class="mb-3">Contacto</h5>
+                            <p><i class="fas fa-envelope me-2"></i> hello@reallygreatsite.com</p>
+                            <p><i class="fas fa-hashtag me-2"></i> @reallygreatsite</p>
+                            <p><i class="fas fa-phone me-2"></i> 123-456-7890</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">
+                        <i class="fas fa-leaf me-2"></i>
+                        <strong>Nutre tu Vida Ahora</strong> - Análisis de Resultados MKT 2025
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Equipo de Marketing Digital © 2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/charts.js"></script>
+</body>
+</html>
